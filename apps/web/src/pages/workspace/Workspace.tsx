@@ -7,5 +7,9 @@ export function Workspace() {
         return <Navigate to="/signin" replace />;
     }
 
-    return <p>workspace woohoo</p>;
+    return (
+        <>
+            <h1>workspace</h1>
+        </>
+    );
 }

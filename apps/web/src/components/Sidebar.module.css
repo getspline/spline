@@ -1,0 +1,13 @@
+.Sidebar {
+    border-right: #242424 1px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    max-width: 200px;
+    min-width: 48px;
+    .Sidebar > * {
+        width: 100%;
+    }
+}

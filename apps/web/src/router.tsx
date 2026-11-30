@@ -5,6 +5,7 @@ import { ErrorPage } from "./pages/ErrorPage";
 import { SignIn } from "./pages/auth/SignIn";
 import { SignUp } from "./pages/auth/SignUp";
 import { Workspace } from "./pages/workspace/Workspace";
+import { workspaceLoader } from "./loaders/workspace";
 
 function Landing() {
     return <h1>Spline</h1>;
@@ -27,8 +28,10 @@ export const router = createBrowserRouter([
             {
                 path: "w/:workspaceId",
                 Component: Workspace,
+                loader: workspaceLoader,
             },
         ],
+        ErrorBoundary: ErrorPage,
     },
     {
         path: "/signin",

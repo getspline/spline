@@ -11,7 +11,8 @@ export function ErrorPage() {
         if (error.status === 404) {
             title = "Page not found";
             description = "The page you're looking for doesn't exist.";
-        } else if (error.status === 403) {
+        } else if (error.status === 401 || error.status === 403) {
+            // if i ever use 403...
             title = "Access denied";
             description = "You don't have permission to access this page.";
         }
